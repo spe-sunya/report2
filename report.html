@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>美味しいもの図鑑</title>
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍴 美味しいもの図鑑</h1>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h2>日本のおいしいを見つけよう。</h2>
+      <p>長崎県のご当地グルメを紹介します！</p>
+    </section>
+
+    <section class="foods" id="foods">
+      <h2>おすすめグルメ</h2>
+      <p class="sub">長崎のおいしい料理を集めました。</p>
+
+      <div class="food-list">
+
+        <div class="food-card" >
+          <h3>長崎ちゃんぽん</h3>
+          <p>📍 主食</p>
+          <p>野菜や海鮮がたっぷり入った麺料理。</p>
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkVwAS5kEGWKvYsdSUNp2QtaC5jX9HGafxyzDc314pD6ofQfK21ZYxXHnh40UMnCmGZVtIx5OUj2WnRBGxqz-9FutsO3mtLQefYLH5Ct7VGt-bntFQGegfNO4_CTfFeV6Y2pg-sPEeLv9v/s800/food_chanpon.png" alt="麺料理">
+          <button onclick="showFood('champon')">詳しく見る</button>
+        </div>
+
+        <div class="food-card">
+          <h3>トルコライス</h3>
+          <p>📍 主食</p>
+          <p>ピラフ・ナポリタン・とんかつが一皿に盛られた、ボリューム満点グルメ。</p>
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxabyAOljnbE0pZZseq04uMR5h0mKVR7XqOWfr4jy0XG30ucqCvdEFVRO1L9UPJ6hdmdG-3fRa4x3FrqI3MwD79Qfj8T7j95qq-mhSejyV4xJZDz3h5Q8PljLIGDJuL-NMQXOMRygnd0u5/s400/food_torukorice.png" alt="トルコライス">
+          <button onclick="showFood('toruko')">詳しく見る</button>
+        </div>
+
+        <div class="food-card">
+          <h3>ハトシ</h3>
+          <p>📍 軽食</p>
+          <p>エビのすり身を食パンで挟んで油で揚げた、長崎の伝統的な卓袱料理。</p>
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieXRh5q74zsowyhyphenhyphenJ_mGCqFyy6W-6Yxqvny-PbYhTGdOOcx5OzFhquYVW40-9y_xZ8Tw7RrMa7T2GmTaw8Mt12SG7UeLCwKvXBQO3Z_TYH0gBzom1QgI6nHbbYofVJJ4wo3AkYz-YZTGYA/s400/food_hatoshi.png" alt="ラーメン">
+          <button onclick="showFood('hatoshi')">詳しく見る</button>
+        </div>
+
+        <div class="food-card">
+          <h3>ミルクセーキ</h3>
+          <p>📍 スイーツ</p>
+          <p>卵とミルクのやさしい甘さに、かき氷のようなシャリッと感がたまらない、冷たいデザート。</p>
+          <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEhFOiaS8lZ23T3tsyeDGpcsylVmKM3H4K_aucXb_VVJTWnDo-S523LmkVOQ5d3btsHHUCGnuEynJSMvPSw-4sEv_wFlk98tZCo7pvUcqWlW26imdK31xh-o-dl1aKMmiWIBDJXQXlKvA/s400/sweets_milk_shake.png" alt="点心">
+          <button onclick="showFood('milkseki')">詳しく見る</button>
+        </div>
+
+      </div>
+
+      <div id="food-detail" class="detail">
+        <p>料理の「詳しく見る」を押してね！</p>
+      </div>
+
+    </section>
+    
+  </main>
+  <script src="report.js"></script>
+</body>
+</html>
